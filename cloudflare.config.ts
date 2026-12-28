@@ -17,6 +17,7 @@ export default defineConfig({
 			}),
 		],
 		env: {
+			SESSION: bindings.kv({ id: "2a64e7b2cd96456fa53d7cc36dd2e161" }),
 			DB: bindings.d1({
 				name: "my-emdash-site",
 			}),
